@@ -12,6 +12,7 @@ import sys
 common_sheets = [
     [f'{x + 1}' for x in range(12)],
     [f'Col {x + 1}' for x in range(12)],
+    [f'DS26-T{x[0]}mm-{x[1]}-FQ' for x in [('C',1.1),('C',1.2),('C',1),('C',2),('C',3),('T',1),('T',2),('T',3)]],
 ]
 common_cols = [
     [letter for letter in string.ascii_uppercase[:8]],
